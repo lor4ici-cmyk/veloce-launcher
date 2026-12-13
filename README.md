@@ -68,3 +68,9 @@ Modern **PySide6 (Qt6)** runner & management launcher for **LarpCity** and **VOD
 - Veloce Launcher **does not modify** your game directories unless you explicitly click **Save**, **Backup / Restore**, or **Download & Install / Update**.
 - Heavy shader caches are intentionally excluded from save/config backups to avoid duplicating tens of gigabytes on disk.
 - Configuration is stored in `~/.config/veloce-launcher/config.json`.
+
+---
+
+## Credits
+
+Built collaboratively by [lor4ici-cmyk](https://github.com/lor4ici-cmyk) and [Gemini](https://github.com/gemini-code-assist).
